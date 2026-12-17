@@ -1,0 +1,7 @@
+url: https://github.com/ffkk520/dsh-auto-watch
+name: ffkk520/dsh-auto-watch
+category: session
+icon: https://raw.githubusercontent.com/ffkk520/dsh-auto-watch/main/icon.png
+description:
+  en: "Watches DSH model streams for provider failures and stalls, retries or fails over to backup models, and answers eligible choice cards under configurable rules."
+  zh: "监控 DSH 会话的模型请求流，遇到供应商故障或静默超时就重试并按顺序切换备用模型，还对符合条件的非敏感选择卡片按设定规则作答。"
